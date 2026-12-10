@@ -296,9 +296,6 @@ export const Footer: React.FC<FooterProps> = ({ setCurrentPage, onSelectService 
             <button onClick={() => handleNavClick('terms')} className="hover:text-slate-200">
               Terms & Conditions
             </button>
-            <button onClick={() => handleNavClick('notfound')} className="hover:text-slate-200">
-              404 Page
-            </button>
           </div>
         </div>
       </div>
