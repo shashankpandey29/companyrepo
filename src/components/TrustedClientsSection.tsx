@@ -14,7 +14,7 @@ export const TrustedClientsSection: React.FC = () => {
   const shouldReduceMotion = useReducedMotion();
 
   return (
-    <section className="bg-white border-b border-slate-200">
+    <section className="bg-white dark:bg-slate-950 border-b border-slate-200 dark:border-slate-800 transition-colors duration-200">
       {/* Stats Strip */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-6">
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 items-center">
@@ -30,10 +30,10 @@ export const TrustedClientsSection: React.FC = () => {
               }}
               className="space-y-1.5"
             >
-              <div className="text-4xl sm:text-5xl font-extrabold tracking-tight text-slate-900 font-['Outfit',sans-serif]">
+              <div className="text-4xl sm:text-5xl font-extrabold tracking-tight text-slate-900 dark:text-white font-['Outfit',sans-serif]">
                 {stat.value}
               </div>
-              <div className="text-[11px] sm:text-xs font-semibold tracking-[0.18em] uppercase text-slate-500">
+              <div className="text-[11px] sm:text-xs font-semibold tracking-[0.18em] uppercase text-slate-500 dark:text-slate-400">
                 {stat.label}
               </div>
             </motion.div>
@@ -67,12 +67,12 @@ export const TrustedClientsSection: React.FC = () => {
           transition={{ duration: shouldReduceMotion ? 0.1 : 0.45 }}
           className="text-center space-y-3 mb-12"
         >
-          <div className="inline-flex items-center gap-2 text-xs font-semibold tracking-[0.22em] uppercase text-slate-600">
-            <span className="w-1.5 h-1.5 rounded-full bg-blue-700"></span>
+          <div className="inline-flex items-center gap-2 text-xs font-semibold tracking-[0.22em] uppercase text-slate-600 dark:text-slate-400">
+            <span className="w-1.5 h-1.5 rounded-full bg-blue-700 dark:bg-blue-400"></span>
             <span>TRUSTED BY</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl lg:text-[2.75rem] font-extrabold tracking-tight text-slate-900 font-['Outfit',sans-serif]">
-            Once visitors. <span className="text-blue-600">Now clients.</span>
+          <h2 className="text-3xl sm:text-4xl lg:text-[2.75rem] font-extrabold tracking-tight text-slate-900 dark:text-white font-['Outfit',sans-serif]">
+            Once visitors. <span className="text-blue-600 dark:text-blue-400">Now clients.</span>
           </h2>
         </motion.div>
 
@@ -82,11 +82,11 @@ export const TrustedClientsSection: React.FC = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-40px' }}
           transition={{ duration: shouldReduceMotion ? 0.1 : 0.5 }}
-          className="rounded-2xl border border-slate-200 overflow-hidden bg-slate-200 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-px shadow-xs"
+          className="rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden bg-slate-200 dark:bg-slate-800 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-px shadow-xs"
         >
           {/* 1. Nirmal Bang */}
-          <div className="bg-slate-50/80 hover:bg-slate-100/80 transition-colors min-h-[190px] sm:min-h-[215px] p-8 flex items-center justify-center relative group">
-            <span className="absolute top-4 right-4 w-2 h-2 rounded-full bg-blue-700" aria-hidden="true" />
+          <div className="bg-slate-50/80 dark:bg-slate-900 hover:bg-slate-100/80 dark:hover:bg-slate-800/80 transition-colors min-h-[190px] sm:min-h-[215px] p-8 flex items-center justify-center relative group">
+            <span className="absolute top-4 right-4 w-2 h-2 rounded-full bg-blue-700 dark:bg-blue-400" aria-hidden="true" />
             <div className="bg-white rounded-xl px-6 py-5 shadow-2xs border border-slate-100 flex items-center gap-3">
               <svg viewBox="0 0 40 32" className="w-9 h-7 shrink-0" aria-hidden="true">
                 <path d="M4 17 L14 27 L34 7 L29 4 L14 19 L8 13 Z" fill="#1E3A8A" />
@@ -104,8 +104,8 @@ export const TrustedClientsSection: React.FC = () => {
           </div>
 
           {/* 2. Wheebox */}
-          <div className="bg-white hover:bg-slate-50 transition-colors min-h-[190px] sm:min-h-[215px] p-8 flex items-center justify-center relative group">
-            <span className="absolute top-4 right-4 w-2 h-2 rounded-full bg-blue-700" aria-hidden="true" />
+          <div className="bg-white dark:bg-slate-900 hover:bg-slate-50 dark:hover:bg-slate-800/80 transition-colors min-h-[190px] sm:min-h-[215px] p-8 flex items-center justify-center relative group">
+            <span className="absolute top-4 right-4 w-2 h-2 rounded-full bg-blue-700 dark:bg-blue-400" aria-hidden="true" />
             <div className="flex items-center gap-2.5">
               <svg viewBox="0 0 40 40" className="w-9 h-9 shrink-0" aria-hidden="true">
                 <defs>
@@ -120,10 +120,10 @@ export const TrustedClientsSection: React.FC = () => {
                 <path d="M8 27 C15 23, 25 23, 32 27" stroke="#FFFFFF" strokeWidth="2.4" fill="none" strokeLinecap="round" />
               </svg>
               <div>
-                <div className="text-2xl font-bold tracking-tight text-[#0369A1] leading-none">
-                  Whee<span className="font-semibold text-[#0284C7]">box</span>
+                <div className="text-2xl font-bold tracking-tight text-[#0369A1] dark:text-sky-400 leading-none">
+                  Whee<span className="font-semibold text-[#0284C7] dark:text-sky-300">box</span>
                 </div>
-                <div className="text-[8px] text-slate-500 mt-1 tracking-tight">
+                <div className="text-[8px] text-slate-500 dark:text-slate-400 mt-1 tracking-tight">
                   Measuring World&apos;s Talent and Skill Potential
                 </div>
               </div>
@@ -131,9 +131,9 @@ export const TrustedClientsSection: React.FC = () => {
           </div>
 
           {/* 3. SkillParkho */}
-          <div className="bg-white hover:bg-slate-50 transition-colors min-h-[190px] sm:min-h-[215px] p-8 flex items-center justify-center relative group">
-            <span className="absolute top-4 right-4 w-2 h-2 rounded-full bg-blue-700" aria-hidden="true" />
-            <div className="bg-[#0F1322] rounded-xl px-5 py-3 shadow-2xs overflow-hidden flex items-center justify-center">
+          <div className="bg-white dark:bg-slate-900 hover:bg-slate-50 dark:hover:bg-slate-800/80 transition-colors min-h-[190px] sm:min-h-[215px] p-8 flex items-center justify-center relative group">
+            <span className="absolute top-4 right-4 w-2 h-2 rounded-full bg-blue-700 dark:bg-blue-400" aria-hidden="true" />
+            <div className="bg-[#0F1322] rounded-xl px-5 py-3 shadow-2xs border border-slate-800 overflow-hidden flex items-center justify-center">
               <img
                 src={skillParkhoLogo}
                 alt="SkillParkho - Skills That Make You Job-Ready"
@@ -144,7 +144,7 @@ export const TrustedClientsSection: React.FC = () => {
           </div>
 
           {/* 4. Centrum */}
-          <div className="bg-white hover:bg-slate-50 transition-colors min-h-[190px] sm:min-h-[215px] p-8 flex items-center justify-center relative group">
+          <div className="bg-white dark:bg-slate-900 hover:bg-slate-50 dark:hover:bg-slate-800/80 transition-colors min-h-[190px] sm:min-h-[215px] p-8 flex items-center justify-center relative group">
             <div className="bg-[#234B9A] px-6 py-3 rounded-xs shadow-2xs flex items-center">
               <span className="text-white font-semibold tracking-[0.3em] text-sm sm:text-base font-sans">
                 C<span className="text-red-400">E</span>NTRUM
@@ -153,27 +153,29 @@ export const TrustedClientsSection: React.FC = () => {
           </div>
 
           {/* 5. Helo Health */}
-          <div className="bg-white hover:bg-slate-50 transition-colors min-h-[190px] sm:min-h-[215px] p-8 flex items-center justify-center relative group">
-            <span className="absolute top-4 right-4 w-2 h-2 rounded-full bg-blue-700" aria-hidden="true" />
+          <div className="bg-white dark:bg-slate-900 hover:bg-slate-50 dark:hover:bg-slate-800/80 transition-colors min-h-[190px] sm:min-h-[215px] p-8 flex items-center justify-center relative group">
+            <span className="absolute top-4 right-4 w-2 h-2 rounded-full bg-blue-700 dark:bg-blue-400" aria-hidden="true" />
             <div className="flex items-center gap-2.5">
-              <div className="w-8 h-8 rounded-full border-2 border-sky-500 flex items-center justify-center text-sky-600 font-bold text-sm">
+              <div className="w-8 h-8 rounded-full border-2 border-sky-500 flex items-center justify-center text-sky-600 dark:text-sky-400 font-bold text-sm">
                 H
               </div>
-              <div className="text-sm sm:text-base font-semibold tracking-[0.14em] text-slate-600">
+              <div className="text-sm sm:text-base font-semibold tracking-[0.14em] text-slate-600 dark:text-slate-200">
                 HELO HEALTH<sup className="text-[9px] text-slate-400 ml-0.5">TM</sup>
               </div>
             </div>
           </div>
 
           {/* 6. Drovika */}
-          <div className="bg-white hover:bg-slate-50 transition-colors min-h-[190px] sm:min-h-[215px] p-8 flex items-center justify-center relative group">
-            <span className="absolute top-4 right-4 w-2 h-2 rounded-full bg-blue-700" aria-hidden="true" />
-            <img
-              src={drovikaLogo}
-              alt="Drovika"
-              referrerPolicy="no-referrer"
-              className="h-14 sm:h-16 w-auto object-contain mix-blend-multiply"
-            />
+          <div className="bg-white dark:bg-slate-900 hover:bg-slate-50 dark:hover:bg-slate-800/80 transition-colors min-h-[190px] sm:min-h-[215px] p-8 flex items-center justify-center relative group">
+            <span className="absolute top-4 right-4 w-2 h-2 rounded-full bg-blue-700 dark:bg-blue-400" aria-hidden="true" />
+            <div className="dark:bg-white dark:rounded-xl dark:px-4 dark:py-2">
+              <img
+                src={drovikaLogo}
+                alt="Drovika"
+                referrerPolicy="no-referrer"
+                className="h-14 sm:h-16 w-auto object-contain mix-blend-multiply"
+              />
+            </div>
           </div>
         </motion.div>
       </div>

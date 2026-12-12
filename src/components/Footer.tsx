@@ -1,6 +1,7 @@
 import React from 'react';
 import { PageId } from '../types';
 import { COMPANY_INFO } from '../data/companyData';
+import mainLogoTsr from '../assets/images/mainlogotsr.png';
 import {
   MapPin,
   ArrowRight,
@@ -57,7 +58,14 @@ export const Footer: React.FC<FooterProps> = ({ setCurrentPage, onSelectService 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10">
           {/* Col 1: Brand & Overview */}
           <div className="lg:col-span-2 space-y-4">
-            <div>
+            <div className="flex items-center gap-3">
+              <div className="w-11 h-11 rounded-lg bg-white border border-slate-700 p-0.5 flex items-center justify-center shrink-0 overflow-hidden shadow-sm">
+                <img
+                  src={mainLogoTsr}
+                  alt="TechSR Solution Logo"
+                  className="w-full h-full object-contain"
+                />
+              </div>
               <span className="text-xl font-bold text-white font-serif">{COMPANY_INFO.name}</span>
             </div>
 

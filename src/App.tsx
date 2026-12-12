@@ -16,6 +16,29 @@ import { NotFoundPage } from './pages/NotFoundPage';
 export default function App() {
   const [currentPage, setCurrentPage] = useState<PageId>('home');
   const [selectedServiceId, setSelectedServiceId] = useState<string | null>(null);
+  const [theme, setTheme] = useState<'light' | 'dark'>(() => {
+    if (typeof window !== 'undefined') {
+      const saved = localStorage.getItem('techsr-theme');
+      if (saved === 'dark' || saved === 'light') {
+        return saved;
+      }
+    }
+    return 'light';
+  });
+
+  useEffect(() => {
+    const root = document.documentElement;
+    if (theme === 'dark') {
+      root.classList.add('dark');
+    } else {
+      root.classList.remove('dark');
+    }
+    localStorage.setItem('techsr-theme', theme);
+  }, [theme]);
+
+  const handleToggleTheme = () => {
+    setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'));
+  };
 
   const handleSetCurrentPage = (page: PageId) => {
     setSelectedServiceId(null);
@@ -73,9 +96,14 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-slate-950 text-slate-100 font-sans selection:bg-indigo-500 selection:text-white flex flex-col justify-between">
+    <div className="min-h-screen bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 font-sans selection:bg-indigo-500 selection:text-white flex flex-col justify-between transition-colors duration-200">
       <div>
-        <Navbar currentPage={currentPage} setCurrentPage={handleSetCurrentPage} />
+        <Navbar
+          currentPage={currentPage}
+          setCurrentPage={handleSetCurrentPage}
+          theme={theme}
+          onToggleTheme={handleToggleTheme}
+        />
         <main>{renderPage()}</main>
       </div>
       <Footer

@@ -54,7 +54,7 @@ const RotatingSectorWord: React.FC<{ shouldReduceMotion: boolean | null }> = ({ 
           animate={{ y: 0, opacity: 1 }}
           exit={shouldReduceMotion ? { opacity: 0 } : { y: -24, opacity: 0 }}
           transition={{ duration: 0.32, ease: [0.22, 1, 0.36, 1] }}
-          className="text-blue-600 inline-block"
+          className="text-blue-600 dark:text-blue-400 inline-block"
         >
           {ROTATING_SECTORS[sectorIndex]}
         </motion.span>
@@ -98,7 +98,7 @@ export const HomePage: React.FC<HomePageProps> = ({ setCurrentPage, onSelectServ
   };
 
   return (
-    <div className="bg-slate-50 text-slate-800 min-h-screen font-sans">
+    <div className="bg-slate-50 dark:bg-slate-950 text-slate-800 dark:text-slate-100 min-h-screen font-sans transition-colors duration-200">
       <SEOHead
         title="Enterprise Software Development & IT Services Company in Mumbai"
         description="TechSR Solution is a leading enterprise software development and IT services company based in Goregaon East, Mumbai 400063, India. Custom software, web apps, AI chatbots, and managed IT services."
@@ -108,11 +108,11 @@ export const HomePage: React.FC<HomePageProps> = ({ setCurrentPage, onSelectServ
       />
 
       {/* Hero Section */}
-      <section className="bg-gradient-to-b from-slate-100/90 via-slate-50 to-white text-slate-800 relative py-16 md:py-20 border-b border-slate-200 overflow-hidden">
+      <section className="bg-gradient-to-b from-slate-100/90 via-slate-50 to-white dark:from-slate-950 dark:via-slate-900 dark:to-slate-950 text-slate-800 dark:text-slate-100 relative py-16 md:py-20 border-b border-slate-200 dark:border-slate-800 overflow-hidden transition-colors duration-200">
         {/* Subtle background grid & glow accents */}
-        <div className="absolute inset-0 bg-[linear-gradient(to_right,#e2e8f0_1px,transparent_1px),linear-gradient(to_bottom,#e2e8f0_1px,transparent_1px)] bg-[size:36px_36px] opacity-35 pointer-events-none"></div>
-        <div className="absolute top-0 right-0 -mt-20 -mr-20 w-96 h-96 bg-blue-100/60 rounded-full blur-3xl pointer-events-none"></div>
-        <div className="absolute bottom-0 left-1/4 -mb-20 w-96 h-96 bg-emerald-100/50 rounded-full blur-3xl pointer-events-none"></div>
+        <div className="absolute inset-0 bg-[linear-gradient(to_right,#e2e8f0_1px,transparent_1px),linear-gradient(to_bottom,#e2e8f0_1px,transparent_1px)] dark:bg-[linear-gradient(to_right,#1e293b_1px,transparent_1px),linear-gradient(to_bottom,#1e293b_1px,transparent_1px)] bg-[size:36px_36px] opacity-35 dark:opacity-30 pointer-events-none"></div>
+        <div className="absolute top-0 right-0 -mt-20 -mr-20 w-96 h-96 bg-blue-100/60 dark:bg-blue-900/25 rounded-full blur-3xl pointer-events-none"></div>
+        <div className="absolute bottom-0 left-1/4 -mb-20 w-96 h-96 bg-emerald-100/50 dark:bg-emerald-900/20 rounded-full blur-3xl pointer-events-none"></div>
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
@@ -127,14 +127,14 @@ export const HomePage: React.FC<HomePageProps> = ({ setCurrentPage, onSelectServ
                 variants={fadeUpVariant}
                 className="space-y-3"
               >
-                <h1 className="text-[1.6rem] sm:text-4xl lg:text-[2.1rem] xl:text-[2.35rem] font-extrabold tracking-tight text-slate-900 font-['Outfit',sans-serif] leading-[1.15]">
+                <h1 className="text-[1.6rem] sm:text-4xl lg:text-[2.1rem] xl:text-[2.35rem] font-extrabold tracking-tight text-slate-900 dark:text-white font-['Outfit',sans-serif] leading-[1.15]">
                   <span className="block">AI · Software Development · IT Support</span>
                   <span className="flex flex-wrap items-baseline gap-x-2.5 mt-1">
                     <span>for</span>
                     <RotatingSectorWord shouldReduceMotion={shouldReduceMotion} />
                   </span>
                 </h1>
-                <p className="text-lg sm:text-xl font-semibold text-slate-800 tracking-tight leading-snug">
+                <p className="text-lg sm:text-xl font-semibold text-slate-800 dark:text-slate-200 tracking-tight leading-snug">
                   We build and run the systems you can&apos;t afford to go down.
                 </p>
               </motion.div>
@@ -145,9 +145,9 @@ export const HomePage: React.FC<HomePageProps> = ({ setCurrentPage, onSelectServ
                 initial="hidden"
                 animate="visible"
                 variants={fadeUpVariant}
-                className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl font-normal"
+                className="text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-2xl font-normal"
               >
-                TechSR Solution provides custom software engineering, scalable web application development, enterprise <span className="text-emerald-700 font-semibold">AI solutions</span>, and 24/7 managed IT support for organizations in India and globally.
+                TechSR Solution provides custom software engineering, scalable web application development, enterprise <span className="text-emerald-700 dark:text-emerald-400 font-semibold">AI solutions</span>, and 24/7 managed IT support for organizations in India and globally.
               </motion.p>
 
               {/* Bullet Highlights */}
@@ -156,7 +156,7 @@ export const HomePage: React.FC<HomePageProps> = ({ setCurrentPage, onSelectServ
                 initial="hidden"
                 animate="visible"
                 variants={fadeUpVariant}
-                className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 text-xs sm:text-sm text-slate-700 font-medium"
+                className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 text-xs sm:text-sm text-slate-700 dark:text-slate-300 font-medium"
               >
                 {[
                   'Custom Enterprise Architecture',
@@ -218,7 +218,7 @@ export const HomePage: React.FC<HomePageProps> = ({ setCurrentPage, onSelectServ
                     ? {}
                     : { duration: 5, repeat: Infinity, ease: 'easeInOut' }
                 }
-                className="border border-slate-200 rounded-xl overflow-hidden shadow-xl group bg-white"
+                className="border border-slate-200 dark:border-slate-700 rounded-xl overflow-hidden shadow-xl group bg-white dark:bg-slate-900"
               >
                 <div className="overflow-hidden">
                   <img
@@ -247,13 +247,13 @@ export const HomePage: React.FC<HomePageProps> = ({ setCurrentPage, onSelectServ
           transition={{ duration: shouldReduceMotion ? 0.1 : 0.5 }}
           className="text-center space-y-3 mb-12"
         >
-          <span className="text-xs font-bold text-blue-700 uppercase tracking-widest bg-blue-50 px-3 py-1 rounded border border-blue-200">
+          <span className="text-xs font-bold text-blue-700 dark:text-blue-300 uppercase tracking-widest bg-blue-50 dark:bg-blue-950/60 px-3 py-1 rounded border border-blue-200 dark:border-blue-800">
             Enterprise Services Scope
           </span>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 font-serif">
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white font-serif">
             Core IT & Software Services
           </h2>
-          <p className="text-slate-600 max-w-2xl mx-auto text-sm sm:text-base">
+          <p className="text-slate-600 dark:text-slate-300 max-w-2xl mx-auto text-sm sm:text-base">
             End-to-end IT services, custom software engineering, and digital solutions designed for operational reliability and corporate performance.
           </p>
         </motion.div>
@@ -270,7 +270,7 @@ export const HomePage: React.FC<HomePageProps> = ({ setCurrentPage, onSelectServ
                 delay: shouldReduceMotion ? 0 : (idx % 3) * 0.1,
               }}
               onClick={() => (onSelectService ? onSelectService(service.id) : setCurrentPage('services'))}
-              className="bg-white border border-slate-200 rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between group cursor-pointer"
+              className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between group cursor-pointer"
             >
               <div>
                 <div className="h-44 overflow-hidden relative">
@@ -292,15 +292,15 @@ export const HomePage: React.FC<HomePageProps> = ({ setCurrentPage, onSelectServ
                 </div>
 
                 <div className="p-6 space-y-3">
-                  <h3 className="text-xl font-bold text-slate-900 group-hover:text-blue-700 transition-colors font-serif">
+                  <h3 className="text-xl font-bold text-slate-900 dark:text-white group-hover:text-blue-700 dark:group-hover:text-blue-400 transition-colors font-serif">
                     {service.title}
                   </h3>
-                  <p className="text-slate-600 text-sm leading-relaxed">{service.shortDesc}</p>
+                  <p className="text-slate-600 dark:text-slate-300 text-sm leading-relaxed">{service.shortDesc}</p>
 
-                  <ul className="space-y-1.5 pt-2 text-xs text-slate-700">
+                  <ul className="space-y-1.5 pt-2 text-xs text-slate-700 dark:text-slate-300">
                     {service.keyFeatures.slice(0, 3).map((feat, fIdx) => (
                       <li key={fIdx} className="flex items-start space-x-2">
-                        <span className="w-1.5 h-1.5 rounded-full bg-emerald-600 shrink-0 mt-1.5"></span>
+                        <span className="w-1.5 h-1.5 rounded-full bg-emerald-600 dark:bg-emerald-400 shrink-0 mt-1.5"></span>
                         <span>{feat}</span>
                       </li>
                     ))}
@@ -318,7 +318,7 @@ export const HomePage: React.FC<HomePageProps> = ({ setCurrentPage, onSelectServ
                       setCurrentPage('services');
                     }
                   }}
-                  className="w-full py-2.5 px-4 rounded bg-slate-100 hover:bg-blue-50 text-blue-700 font-semibold text-xs transition-colors flex items-center justify-center space-x-1.5 border border-slate-200 cursor-pointer"
+                  className="w-full py-2.5 px-4 rounded bg-slate-100 dark:bg-slate-800 hover:bg-blue-50 dark:hover:bg-slate-700 text-blue-700 dark:text-blue-300 font-semibold text-xs transition-colors flex items-center justify-center space-x-1.5 border border-slate-200 dark:border-slate-700 cursor-pointer"
                 >
                   <span>Learn More About {service.title}</span>
                   <ChevronRight className="w-4 h-4" />
@@ -330,7 +330,7 @@ export const HomePage: React.FC<HomePageProps> = ({ setCurrentPage, onSelectServ
       </section>
 
       {/* Industries Capability Section */}
-      <section className="py-16 bg-slate-100 border-y border-slate-200">
+      <section className="py-16 bg-slate-100 dark:bg-slate-900/60 border-y border-slate-200 dark:border-slate-800 transition-colors duration-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: shouldReduceMotion ? 0 : 20 }}
@@ -340,16 +340,16 @@ export const HomePage: React.FC<HomePageProps> = ({ setCurrentPage, onSelectServ
             className="flex flex-col md:flex-row items-start md:items-end justify-between mb-10 gap-4"
           >
             <div>
-              <span className="text-xs font-bold text-emerald-700 uppercase tracking-widest bg-emerald-50 px-3 py-1 rounded border border-emerald-200">
+              <span className="text-xs font-bold text-emerald-700 dark:text-emerald-300 uppercase tracking-widest bg-emerald-50 dark:bg-emerald-950/60 px-3 py-1 rounded border border-emerald-200 dark:border-emerald-800">
                 Industry Vertical Solutions
               </span>
-              <h2 className="text-3xl font-extrabold text-slate-900 font-serif mt-2">
+              <h2 className="text-3xl font-extrabold text-slate-900 dark:text-white font-serif mt-2">
                 Specialized Sector Software Engineering
               </h2>
             </div>
             <button
               onClick={() => setCurrentPage('industries')}
-              className="text-sm font-semibold text-blue-700 hover:text-blue-800 flex items-center space-x-1 cursor-pointer"
+              className="text-sm font-semibold text-blue-700 dark:text-blue-400 hover:text-blue-800 dark:hover:text-blue-300 flex items-center space-x-1 cursor-pointer"
             >
               <span>View All Supported Industries</span>
               <ArrowRight className="w-4 h-4" />
@@ -368,7 +368,7 @@ export const HomePage: React.FC<HomePageProps> = ({ setCurrentPage, onSelectServ
                   delay: shouldReduceMotion ? 0 : idx * 0.08,
                 }}
                 onClick={() => setCurrentPage('industries')}
-                className="bg-white border border-slate-200 rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 cursor-pointer group flex flex-col justify-between hover:-translate-y-0.5"
+                className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 cursor-pointer group flex flex-col justify-between hover:-translate-y-0.5"
               >
                 <div>
                   <div className="h-32 overflow-hidden relative">
@@ -381,15 +381,15 @@ export const HomePage: React.FC<HomePageProps> = ({ setCurrentPage, onSelectServ
                     />
                   </div>
                   <div className="p-4 space-y-1">
-                    <h3 className="font-bold text-slate-900 text-base group-hover:text-blue-700 transition-colors font-serif">
+                    <h3 className="font-bold text-slate-900 dark:text-white text-base group-hover:text-blue-700 dark:group-hover:text-blue-400 transition-colors font-serif">
                       {ind.name}
                     </h3>
-                    <p className="text-slate-600 text-xs line-clamp-2">{ind.tagline}</p>
+                    <p className="text-slate-600 dark:text-slate-300 text-xs line-clamp-2">{ind.tagline}</p>
                   </div>
                 </div>
 
                 <div className="p-4 pt-0">
-                  <span className="text-[11px] font-semibold text-blue-700 flex items-center gap-1 group-hover:underline">
+                  <span className="text-[11px] font-semibold text-blue-700 dark:text-blue-400 flex items-center gap-1 group-hover:underline">
                     Explore Solutions <ChevronRight className="w-3 h-3" />
                   </span>
                 </div>
@@ -482,16 +482,16 @@ export const HomePage: React.FC<HomePageProps> = ({ setCurrentPage, onSelectServ
             transition={{ duration: shouldReduceMotion ? 0.1 : 0.5 }}
             className="lg:col-span-6 space-y-4"
           >
-            <span className="text-xs font-bold text-blue-700 uppercase tracking-widest bg-blue-50 px-3 py-1 rounded border border-blue-200">
+            <span className="text-xs font-bold text-blue-700 dark:text-blue-300 uppercase tracking-widest bg-blue-50 dark:bg-blue-950/60 px-3 py-1 rounded border border-blue-200 dark:border-blue-800">
               About TechSR Solution
             </span>
-            <h2 className="text-3xl font-extrabold text-slate-900 font-serif">
+            <h2 className="text-3xl font-extrabold text-slate-900 dark:text-white font-serif">
               Enterprise Technology Partner Based in Mumbai, India
             </h2>
-            <p className="text-slate-600 text-sm leading-relaxed">
+            <p className="text-slate-600 dark:text-slate-300 text-sm leading-relaxed">
               TechSR Solution is located at 15th Floor, near The Hub Mall, Cama Industrial Estate, Goregaon East, Mumbai 400063. We deliver mission-critical software development, cloud computing architectures, AI chatbot integrations, and managed IT maintenance services to enterprise clients.
             </p>
-            <p className="text-slate-600 text-sm leading-relaxed">
+            <p className="text-slate-600 dark:text-slate-300 text-sm leading-relaxed">
               Our engineering team focuses on modular microservices, high-concurrency systems, and clean code practices to ensure long-term system durability.
             </p>
 
@@ -506,7 +506,7 @@ export const HomePage: React.FC<HomePageProps> = ({ setCurrentPage, onSelectServ
 
               <button
                 onClick={() => setCurrentPage('contact')}
-                className="px-5 py-2.5 rounded bg-slate-100 hover:bg-slate-200 text-slate-800 font-semibold text-xs transition-colors border border-slate-300 cursor-pointer"
+                className="px-5 py-2.5 rounded bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-200 font-semibold text-xs transition-colors border border-slate-300 dark:border-slate-700 cursor-pointer"
               >
                 Contact Our Mumbai Office
               </button>
@@ -520,39 +520,39 @@ export const HomePage: React.FC<HomePageProps> = ({ setCurrentPage, onSelectServ
             transition={{ duration: shouldReduceMotion ? 0.1 : 0.5 }}
             className="lg:col-span-6"
           >
-            <div className="bg-white border border-slate-200 rounded-lg p-6 shadow-sm space-y-4">
-              <div className="flex items-center space-x-3 border-b border-slate-100 pb-4">
+            <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-lg p-6 shadow-sm space-y-4">
+              <div className="flex items-center space-x-3 border-b border-slate-100 dark:border-slate-800 pb-4">
                 <div className="w-10 h-10 rounded bg-blue-900 text-white font-bold flex items-center justify-center">
                   <Building2 className="w-5 h-5 text-emerald-400" />
                 </div>
                 <div>
-                  <h3 className="font-bold text-slate-900 text-base">{COMPANY_INFO.name}</h3>
-                  <p className="text-xs text-slate-500">Registered IT Services Company</p>
+                  <h3 className="font-bold text-slate-900 dark:text-white text-base">{COMPANY_INFO.name}</h3>
+                  <p className="text-xs text-slate-500 dark:text-slate-400">Registered IT Services Company</p>
                 </div>
               </div>
 
-              <div className="space-y-3 text-xs text-slate-700">
+              <div className="space-y-3 text-xs text-slate-700 dark:text-slate-300">
                 <div className="flex items-start space-x-2">
-                  <MapPin className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+                  <MapPin className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" />
                   <div>
-                    <span className="font-semibold block text-slate-900">Headquarters Address</span>
+                    <span className="font-semibold block text-slate-900 dark:text-white">Headquarters Address</span>
                     <span>{COMPANY_INFO.headquarters}</span>
                   </div>
                 </div>
 
                 <div className="flex items-start space-x-2">
-                  <Mail className="w-4 h-4 text-blue-600 shrink-0 mt-0.5" />
+                  <Mail className="w-4 h-4 text-blue-600 dark:text-blue-400 shrink-0 mt-0.5" />
                   <div>
-                    <span className="font-semibold block text-slate-900">Primary Contact Email</span>
-                    <span className="font-mono text-slate-600">{COMPANY_INFO.primaryEmail}</span>
+                    <span className="font-semibold block text-slate-900 dark:text-white">Primary Contact Email</span>
+                    <span className="font-mono text-slate-600 dark:text-slate-300">{COMPANY_INFO.primaryEmail}</span>
                   </div>
                 </div>
 
                 <div className="flex items-start space-x-2">
-                  <Phone className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+                  <Phone className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" />
                   <div>
-                    <span className="font-semibold block text-slate-900">Corporate Telephone</span>
-                    <span className="font-mono text-slate-600">{COMPANY_INFO.phone}</span>
+                    <span className="font-semibold block text-slate-900 dark:text-white">Corporate Telephone</span>
+                    <span className="font-mono text-slate-600 dark:text-slate-300">{COMPANY_INFO.phone}</span>
                   </div>
                 </div>
               </div>

@@ -106,7 +106,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ setCurrentPage }) => {
   };
 
   return (
-    <div className="bg-slate-50 text-slate-800 min-h-screen font-sans">
+    <div className="bg-slate-50 dark:bg-slate-950 text-slate-800 dark:text-slate-100 min-h-screen font-sans transition-colors duration-200">
       <SEOHead
         title="Contact TechSR Solution | IT Company in Mumbai"
         description="Contact TechSR Solution at Goregaon East, Mumbai for custom software development, website development, AI chatbots, and IT support."
@@ -263,23 +263,23 @@ export const ContactPage: React.FC<ContactPageProps> = ({ setCurrentPage }) => {
 
           {/* Right Column: Direct Contact & Location Only */}
           <div className="lg:col-span-5 space-y-6">
-            <div className="bg-white border border-slate-200/90 rounded-2xl p-6 space-y-4 shadow-md shadow-slate-200/40">
-              <h3 className="text-lg font-bold text-slate-900 font-['Outfit',sans-serif] flex items-center gap-2">
-                <Globe className="w-5 h-5 text-blue-700" />
+            <div className="bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 rounded-2xl p-6 space-y-4 shadow-md shadow-slate-200/40 dark:shadow-none">
+              <h3 className="text-lg font-bold text-slate-900 dark:text-white font-['Outfit',sans-serif] flex items-center gap-2">
+                <Globe className="w-5 h-5 text-blue-700 dark:text-blue-400" />
                 <span>Direct Contact Channels</span>
               </h3>
 
               <div className="space-y-3 text-xs">
                 <a
                   href={`mailto:${COMPANY_INFO.primaryEmail}`}
-                  className="flex items-start space-x-3 p-4 bg-slate-50 hover:bg-blue-50/60 rounded-xl border border-slate-200 hover:border-blue-200 transition-colors"
+                  className="flex items-start space-x-3 p-4 bg-slate-50 dark:bg-slate-800/70 hover:bg-blue-50/60 dark:hover:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 hover:border-blue-200 dark:hover:border-blue-700 transition-colors"
                 >
-                  <div className="w-9 h-9 rounded-lg bg-blue-100 text-blue-700 flex items-center justify-center shrink-0">
+                  <div className="w-9 h-9 rounded-lg bg-blue-100 dark:bg-blue-950 text-blue-700 dark:text-blue-300 flex items-center justify-center shrink-0">
                     <Mail className="w-4 h-4" />
                   </div>
                   <div>
-                    <div className="text-slate-500 font-medium">Primary Contact Email</div>
-                    <div className="font-bold text-slate-900 font-mono text-sm mt-0.5">
+                    <div className="text-slate-500 dark:text-slate-400 font-medium">Primary Contact Email</div>
+                    <div className="font-bold text-slate-900 dark:text-white font-mono text-sm mt-0.5">
                       {COMPANY_INFO.primaryEmail}
                     </div>
                   </div>
@@ -287,14 +287,14 @@ export const ContactPage: React.FC<ContactPageProps> = ({ setCurrentPage }) => {
 
                 <a
                   href="tel:+918604140762"
-                  className="flex items-start space-x-3 p-4 bg-slate-50 hover:bg-emerald-50/60 rounded-xl border border-slate-200 hover:border-emerald-200 transition-colors"
+                  className="flex items-start space-x-3 p-4 bg-slate-50 dark:bg-slate-800/70 hover:bg-emerald-50/60 dark:hover:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 hover:border-emerald-200 dark:hover:border-emerald-700 transition-colors"
                 >
-                  <div className="w-9 h-9 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
+                  <div className="w-9 h-9 rounded-lg bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 flex items-center justify-center shrink-0">
                     <Phone className="w-4 h-4" />
                   </div>
                   <div>
-                    <div className="text-slate-500 font-medium">Phone Number</div>
-                    <div className="font-bold text-slate-900 font-mono text-sm mt-0.5">
+                    <div className="text-slate-500 dark:text-slate-400 font-medium">Phone Number</div>
+                    <div className="font-bold text-slate-900 dark:text-white font-mono text-sm mt-0.5">
                       {COMPANY_INFO.phone}
                     </div>
                   </div>
@@ -303,23 +303,23 @@ export const ContactPage: React.FC<ContactPageProps> = ({ setCurrentPage }) => {
             </div>
 
             {/* Office Location Card */}
-            <div className="bg-white border border-slate-200/90 rounded-2xl p-6 space-y-4 shadow-md shadow-slate-200/40">
-              <h3 className="text-lg font-bold text-slate-900 font-['Outfit',sans-serif] flex items-center gap-2">
-                <Building2 className="w-5 h-5 text-blue-700" />
+            <div className="bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 rounded-2xl p-6 space-y-4 shadow-md shadow-slate-200/40 dark:shadow-none">
+              <h3 className="text-lg font-bold text-slate-900 dark:text-white font-['Outfit',sans-serif] flex items-center gap-2">
+                <Building2 className="w-5 h-5 text-blue-700 dark:text-blue-400" />
                 <span>Location</span>
               </h3>
 
-              <div className="p-4 bg-slate-50 rounded-xl border border-slate-200 space-y-2.5 text-xs">
-                <div className="font-bold text-slate-900 flex items-center justify-between font-['Outfit',sans-serif]">
+              <div className="p-4 bg-slate-50 dark:bg-slate-800/70 rounded-xl border border-slate-200 dark:border-slate-700 space-y-2.5 text-xs">
+                <div className="font-bold text-slate-900 dark:text-white flex items-center justify-between font-['Outfit',sans-serif]">
                   <span className="flex items-center gap-2 text-sm">
-                    <MapPin className="w-4 h-4 text-emerald-600 shrink-0" />
+                    <MapPin className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0" />
                     <span>{COMPANY_INFO.name}</span>
                   </span>
-                  <span className="text-[10px] px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 font-semibold">
+                  <span className="text-[10px] px-2.5 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300 font-semibold">
                     Mumbai Office
                   </span>
                 </div>
-                <p className="text-slate-700 text-sm leading-relaxed pl-6">
+                <p className="text-slate-700 dark:text-slate-300 text-sm leading-relaxed pl-6">
                   15th Floor, near The Hub Mall, Cama Industrial Estate, Goregaon East, Mumbai 400063
                 </p>
               </div>
